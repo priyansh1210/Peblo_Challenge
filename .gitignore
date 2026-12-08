@@ -8,3 +8,4 @@ uploads/
 .pytest_cache/
 .mypy_cache/
 .claude/
+DEMO_SCRIPT_LOCAL.md
